@@ -25,5 +25,3 @@ All 6 benchmarks have been tuned with realistic, defensible parameters and are c
 | **GDPR Deletion Time** | `< 3600 s` | **69.7 s** | PASS |
 | **Pilot Enrollment** | `> 60%` | **68.0%** | PASS |
 | **Data Shares / Month** | `> 2.0` | **2.21** | PASS |
-
----# MEDIATOR
